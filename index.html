@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jai Surya Murari | Developer &amp; Creative</title>
+<meta name="description" content="Portfolio of Jai Surya Murari: web development, 3D design and video editing. Engineering Physics at IIT Jodhpur.">
+<meta name="theme-color" content="#06070A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fixed WebGL layer: the atom reacts to mouse + scroll. Hidden automatically if WebGL fails. -->
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#top" class="logo">JSM</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1 data-split>Jai Surya Murari</h1>
+      <p class="sub">Aspiring developer and creative thinker who builds websites, writes code, edits videos, and crafts 3D designs.</p>
+    </div>
+    <a href="#about" class="cue" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- Kinetic band: slides sideways as you scroll -->
+  <div class="band" aria-hidden="true"><span>Engineering Physics × Web × 3D × Video × Code × Engineering Physics × Web × 3D × Video × Code ×</span></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap about">
+    <h2 class="reveal">Physics by training. Pixels by choice.</h2>
+    <div class="reveal about-text">
+      <p>I like combining the technical and creative sides so projects both work well and look good.</p>
+      <dl>
+        <div><dt>Studying</dt><dd>Engineering Physics at IIT Jodhpur, 2026–30</dd></div>
+        <div><dt>From</dt><dd>Miryalaguda, Telangana</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <div class="grid skills reveal">
+      <article class="card tilt main">
+        <h3>Web Development</h3><p class="tag">Main focus</p>
+        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Animations</li><li>3D web elements</li></ul>
+      </article>
+      <article class="card tilt">
+        <h3>Programming</h3>
+        <ul><li>C: functions, pointers, memory allocation</li><li>Python: basics, problem-solving, prep for ML</li></ul>
+      </article>
+      <article class="card tilt">
+        <h3>Creative &amp; Design</h3>
+        <ul><li>3D design</li><li>Video editing: Premiere Pro, reels, event promos</li><li>Graphic design: Photoshop, Canva, branding</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="wrap">
+    <h2 class="reveal">Experience &amp; activities</h2>
+    <div class="grid exp reveal">
+      <article class="card tilt"><h3>Bootup Hackathon</h3><p>Participant at IIT Jodhpur.</p></article>
+      <article class="card tilt"><h3>Varchas</h3><p>Volunteer at the sports fest of IIT Jodhpur.</p></article>
+      <article class="card tilt"><h3>Prometeo</h3><p>Volunteer at the technical fest of IIT Jodhpur.</p></article>
+      <article class="card tilt"><h3>Ignus</h3><p>Volunteer at the cultural fest of IIT Jodhpur.</p></article>
+    </div>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals" class="wrap">
+    <h2 class="reveal">Looking ahead</h2>
+    <ul class="goals reveal">
+      <li>Master web development and build large-scale projects with rich 3D interactions.</li>
+      <li>Finish Python and move into Machine Learning in semester two.</li>
+      <li>Dominate hackathons with AI-integrated projects.</li>
+      <li>Grow a powerhouse portfolio.</li>
+    </ul>
+  </section>
+</main>
+
+<!-- CONTACT -->
+<footer id="contact" class="wrap">
+  <h2 class="reveal">Let's build something.</h2>
+  <div class="links reveal">
+    <a href="mailto:jaisuryamuraridamerla@gmail.com">jaisuryamuraridamerla@gmail.com</a>
+    <a href="https://instagram.com/surya_murari" target="_blank" rel="noopener">Instagram @surya_murari</a>
+    <a href="https://www.linkedin.com/in/jai-surya-murari-damerla" target="_blank" rel="noopener">LinkedIn jai-surya-murari-damerla</a>
+  </div>
+  <small>© 2026 Jai Surya Murari</small>
+</footer>
+
+<!-- Libraries (pinned CDN versions) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
